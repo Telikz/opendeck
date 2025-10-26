@@ -1,0 +1,107 @@
+{
+  "name": "Availability",
+  "cards": [
+    {
+      "front": "What is Availability in software architecture?",
+      "back": "Probability system is operational and accessible when needed. Measured as percentage uptime. Example: 99.9% availability (three nines) = 43 minutes downtime/month.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why is Availability important?",
+      "back": "Affects business revenue, user satisfaction, reputation. Unavailability costs money directly (lost transactions) and indirectly (lost trust). Critical for always-on services.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are key Availability metrics?",
+      "back": "Uptime percentage, Mean Time Between Failures (MTBF), Mean Time To Recover (MTTR), Recovery Point Objective (RPO - data loss tolerance), Recovery Time Objective (RTO - downtime tolerance).",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are tactics to improve Availability?",
+      "back": "Redundancy (replication, backups), health checks, failover mechanisms, graceful degradation, bulkheads (isolate failures), circuit breakers, monitoring, automatic recovery.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Redundancy and its role in Availability?",
+      "back": "Duplicate critical components so failure doesn't cause outage. Server replication, database replication, network links. Tradeoff: cost, complexity, consistency challenges.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Active-Active vs Active-Passive redundancy?",
+      "back": "Active-Active: all copies serve requests. Active-Passive: standby copy takes over if primary fails. Active-Active better utilizes resources, Active-Passive simpler and better for consistency.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Failover and how does it improve Availability?",
+      "back": "Automatic switching to backup component when primary fails. Requires: detecting failure, routing traffic, potentially recovering failed component. Health checks enable fast detection.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Graceful Degradation?",
+      "back": "System continues operating with reduced functionality when components fail. Example: showing cached results if database is unavailable. Better than complete failure.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Bulkhead pattern in Availability?",
+      "back": "Isolate resources so failure in one area doesn't cascade to others. Example: separate thread pools for different services. Prevents single failure from taking down entire system.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Circuit Breaker pattern?",
+      "back": "Prevents cascading failures by stopping calls to failing service. States: Closed (normal), Open (failing, reject), Half-Open (test recovery). Returns error quickly instead of hanging.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Retry Logic in Availability?",
+      "back": "Automatically retry failed requests. Helps with transient failures. Must include: backoff strategy (exponential), max retries, timeout. Avoid retry storms.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Disaster Recovery and difference from High Availability?",
+      "back": "High Availability: prevent outages through redundancy. Disaster Recovery: recover from outages/data loss via backups. Both needed: HA for prevention, DR for worst case.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are single points of failure and how to eliminate them?",
+      "back": "Components without backup, causing outage if they fail. Eliminate through: redundancy, load balancing, failover. Example: database replication eliminates single database as single point of failure.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Health Checking in Availability?",
+      "back": "Regular automated verification that components are operational. Readiness: ready to serve requests. Liveness: still running. Enables automatic detection of failures and failover triggering.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Monitoring's role in Availability?",
+      "back": "Continuous observation of system health. Detects issues before they impact users. Enables fast response. Collects metrics, logs, traces. Alerts teams of problems.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why does Availability matter financially?",
+      "back": "Downtime = lost revenue, lost customers, SLA penalties. Stripe losing 1 hour = $300K+ revenue loss. Each 9 of uptime (99%, 99.9%, 99.99%) costs exponentially more. Balance cost of redundancy vs cost of outages.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is MTBF vs MTTR tradeoff in Availability design?",
+      "back": "MTBF (Mean Time Between Failures): reduce through quality, testing, redundancy. MTTR (Mean Time To Recover): reduce through automation, monitoring, runbooks. Both matter: 99.99% needs both frequent failures prevented AND fast recovery.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

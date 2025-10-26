@@ -1,0 +1,95 @@
+{
+  "name": "Microservices Architecture",
+  "cards": [
+    {
+      "front": "What is Microservices Architecture?",
+      "back": "Architectural style structuring application as collection of loosely coupled, independently deployable services. Each service handles specific business capability and communicates via APIs.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are key characteristics of Microservices?",
+      "back": "Independent deployment, own data stores, organized around business capabilities, loosely coupled, independently scalable, fault isolated, technology diverse.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are advantages of Microservices?",
+      "back": "Independent scaling, independent deployment, technology flexibility, fault isolation, organizational alignment, easier to understand individual services.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are challenges of Microservices?",
+      "back": "Distributed system complexity, network latency, data consistency issues, testing difficulty, operational overhead, service discovery, monitoring, debugging.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the difference between Monolith and Microservices?",
+      "back": "Monolith: single codebase, shared database, deployed as unit. Microservices: multiple codebases, separate databases, independently deployed. Microservices more scalable but more complex operationally.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How do microservices communicate?",
+      "back": "Synchronous: REST, gRPC, GraphQL. Asynchronous: message queues (RabbitMQ, Kafka), event buses, webhooks. Choose based on latency requirements and coupling tolerance.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the Database per Service pattern?",
+      "back": "Each microservice owns its database. Prevents tight coupling, allows schema changes independently, but introduces data consistency challenges across services.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How do you handle transactions across services?",
+      "back": "Use Saga pattern: orchestration (central coordinator) or choreography (services publish events). Accept eventual consistency instead of ACID. Implement compensating transactions for rollback.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Service Discovery?",
+      "back": "Mechanism for services to find each other in distributed systems. Server-side: load balancer maintains registry. Client-side: client queries service registry. Tools: Consul, Eureka, Kubernetes.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is API Gateway pattern?",
+      "back": "Single entry point for all client requests. Routes requests to appropriate services, handles cross-cutting concerns (authentication, logging, rate limiting), shields clients from service complexity.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Circuit Breaker pattern in Microservices?",
+      "back": "Prevents cascading failures when service is unavailable. States: Closed (normal), Open (failing, reject calls), Half-Open (test recovery). Returns fallback after timeout.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the Strangler Fig pattern?",
+      "back": "Gradually migrate monolith to microservices. Extract services one by one, redirect traffic via facade. Old system continues operating until fully replaced. Reduces risk of big-bang migration.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "When should you NOT use Microservices?",
+      "back": "Small team (<3 people), small application, strict consistency requirements, real-time data sharing, network calls cost prohibitive (embedded systems), no containerization infrastructure.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why is Microservices complexity worth the cost?",
+      "back": "Enables scaling: Netflix deploys 1000+ instances, Amazon serves 100M+ requests/day. Enables agility: services deploy independently, teams move fast. Single monolith can't match this scale/velocity. But only for companies that need it.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the organizational impact of Microservices?",
+      "back": "Conway's Law: architecture mirrors org structure. Microservices force small independent teams. Bad org structures make microservices fail. Success requires: ownership, autonomous teams, clear boundaries. Tech alone isn't enough.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

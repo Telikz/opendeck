@@ -1,0 +1,101 @@
+{
+  "name": "Domain-Driven Design",
+  "cards": [
+    {
+      "front": "What is Domain-Driven Design (DDD)?",
+      "back": "Approach to software design emphasizing collaboration between developers and domain experts. Focus on core domain logic, use ubiquitous language, model business concepts directly.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Ubiquitous Language in DDD?",
+      "back": "Shared language used by both developers and domain experts. Used in code, documentation, conversations. Prevents miscommunication and keeps models aligned with business needs.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is a Domain in DDD?",
+      "back": "Subject area of business that software operates in. Customer management, order processing, inventory. DDD emphasizes understanding the domain deeply before coding.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is a Bounded Context in DDD?",
+      "back": "Explicit boundary where ubiquitous language is applicable. Different contexts can have different models for same entity. Example: 'Customer' in Sales vs Support has different attributes and rules.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is an Entity in DDD?",
+      "back": "Domain object with unique identity that persists over time. Identity matters more than attributes. Example: Person with SSN, Order with ID. Distinct from Value Objects.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is a Value Object in DDD?",
+      "back": "Domain object defined by attributes, not identity. Two Value Objects are equal if attributes match. Immutable. Examples: Address, Money, Color. Easy to create/discard.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is an Aggregate in DDD?",
+      "back": "Cluster of entities/value objects treated as single unit. Has Aggregate Root (entry point). Root enforces invariants and consistency within aggregate. Controls database transactions.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is an Aggregate Root in DDD?",
+      "back": "Entity at root of aggregate, controls access to other members. External code interacts through root. Root enforces business rules and invariants. Only roots are directly referenced.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is a Repository in DDD?",
+      "back": "Interface that abstracts collection-like access to aggregates. Persists/retrieves aggregates from storage. Encapsulates queries. Depends on Repository interface, not implementation.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is a Domain Service in DDD?",
+      "back": "Service containing domain logic that doesn't fit in entity or value object. Stateless, uses repository/other services. Example: TransferMoneyService coordinating between accounts.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is an Application Service in DDD?",
+      "back": "Coordinates domain logic, repositories, external systems. Receives user request, orchestrates work, returns result. Thin layer between UI and domain. Handles transactions.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is a Factory in DDD?",
+      "back": "Creates aggregates or value objects encapsulating complex creation logic. Ensures objects are created in valid state. Separate creation responsibility from objects themselves.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are Domain Events in DDD?",
+      "back": "Notifications that something important happened in domain. Example: OrderPlaced, PaymentProcessed. Decouples bounded contexts, enables event sourcing, helps understand business flow.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the relationship between DDD and Microservices?",
+      "back": "Bounded Contexts map naturally to microservices. Each service enforces its context boundaries. Enables clear ownership, independent data stores, loose coupling between services.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why does DDD require domain expert collaboration?",
+      "back": "Developers without domain knowledge build wrong models. Wrong models require costly rework. Domain experts know what matters, what's stable, what changes. Ubiquitous language prevents miscommunication. Early collaboration beats late rework.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the cost of wrong domain boundaries?",
+      "back": "Wrong bounded contexts couple unrelated concepts. Changes ripple across services. Hard to understand, hard to test. Microservices architecture fails silently. Good boundaries need domain understanding first, not just technical decomposition.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

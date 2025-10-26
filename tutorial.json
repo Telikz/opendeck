@@ -1,0 +1,35 @@
+{
+  "name": "Tutorial Deck",
+  "cards": [
+    {
+      "front": "What is a flashcard?",
+      "back": "A flashcard is a study tool with a question on the front and answer on the back used for learning and memorization.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How do you rate a card in spacdr?",
+      "back": "Press 'r' to rate a card, then select a score from 1-5 (1=hard, 5=easy).",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What keyboard shortcut flips a card?",
+      "back": "Press 'h' or 'l' to flip between the front and back of a card.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How do you navigate between cards?",
+      "back": "Press 'j' to go to the next card or 'k' to go to the previous card.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What does spaced repetition do?",
+      "back": "Spaced repetition optimizes learning by reviewing cards at increasing intervals, focusing on cards you struggle with.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

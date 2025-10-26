@@ -1,0 +1,89 @@
+{
+  "name": "Clean Architecture",
+  "cards": [
+    {
+      "front": "What is Clean Architecture?",
+      "back": "An architectural approach that creates systems independent of frameworks, databases, UI, and external agencies. Code is organized in concentric circles with dependencies pointing inward.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are the layers of Clean Architecture?",
+      "back": "Entities (business rules), Use Cases (application business rules), Interface Adapters (controllers, gateways, presenters), Frameworks & Drivers (web, DB, UI).",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the Dependency Rule in Clean Architecture?",
+      "back": "Dependencies should always point inward. Inner circles should not know about outer circles. Outer layers can depend on inner layers, never the reverse.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are Entities in Clean Architecture?",
+      "back": "Core business rules that are fundamental to the business. Framework-independent. Should encapsulate business logic and remain stable across application changes.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are Use Cases in Clean Architecture?",
+      "back": "Application-specific business rules. Define what the application does. Orchestrate flow of data to/from Entities. Independent of frameworks and delivery mechanisms.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are Interface Adapters in Clean Architecture?",
+      "back": "Convert data between Use Cases and external systems. Include controllers, gateways, presenters. Translate between outer circle technology and inner circle business logic.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the Frameworks & Drivers layer?",
+      "back": "Outermost layer with web frameworks, databases, UI code, web services. Where external dependencies live. Should be thin and contain minimal logic.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How does Clean Architecture relate to testability?",
+      "back": "Business rules (Entities and Use Cases) can be tested without frameworks or UI. Faster tests, no database needed. Only test what changes in each layer.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the Dependency Inversion in Clean Architecture?",
+      "back": "Use Cases don't directly call Repositories. Instead, Use Cases depend on Repository interfaces. Concrete implementations are injected, satisfying the Dependency Inversion Principle.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How do you structure a Clean Architecture project?",
+      "back": "Create directories by Use Case or domain, each containing Entities, Use Cases, Interfaces, Adapters. Keep layers separate. Example: /features/user/domain, /features/user/application, /features/user/adapters.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is a Presenter in Clean Architecture?",
+      "back": "Adapter that formats Use Case output for UI. Converts response model to view model. UI doesn't directly display Use Case output. Enables multiple UI formats.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is a Gateway in Clean Architecture?",
+      "back": "Interface that abstracts external systems (databases, APIs). Use Cases depend on Gateway interface, not concrete implementation. Allows swapping implementations.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why does Clean Architecture reduce development cost?",
+      "back": "Business logic stays stable, UI/DB/frameworks change. Independent layers = changes don't cascade. Business rules testable without UI/DB = fast feedback. Less debugging, less rework. Compound savings over years.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the risk of violating the Dependency Rule?",
+      "back": "Inner layers depend on outer layers = tight coupling. Changes to UI/DB break business logic. Can't test business logic independently. Framework changes force rewrites. Dependency Rule violation is technical debt time bomb.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

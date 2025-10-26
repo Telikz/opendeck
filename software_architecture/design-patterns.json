@@ -1,0 +1,89 @@
+{
+  "name": "Design Patterns",
+  "cards": [
+    {
+      "front": "What are design patterns?",
+      "back": "Reusable solutions to common problems in software design. They provide templates for writing maintainable code and improve communication between developers.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are the three categories of design patterns?",
+      "back": "Creational (object creation), Structural (object composition), Behavioral (object interaction and responsibility distribution).",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain the Singleton pattern",
+      "back": "Ensures a class has only one instance and provides a global point of access to it. Use for logging, database connections, thread pools. Be careful with testing and thread safety.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain the Factory pattern",
+      "back": "Creates objects without specifying exact classes. Client code uses factory interface instead of new operator. Allows changing implementations without modifying client code.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain the Builder pattern",
+      "back": "Constructs complex objects step by step. Separates construction logic from representation. Useful for objects with many optional parameters or complex initialization.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the difference between Factory and Builder?",
+      "back": "Factory creates objects in one step, often with polymorphism. Builder constructs complex objects step by step with optional parameters. Use Factory for simple object creation, Builder for complex initialization.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain the Adapter pattern",
+      "back": "Converts interface of a class into another clients expect. Makes incompatible interfaces work together. Useful for integrating old code with new systems or third-party libraries.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain the Decorator pattern",
+      "back": "Attaches additional responsibilities to objects dynamically. More flexible alternative to subclassing. Example: wrapping a SimpleCoffee with MilkDecorator or SugarDecorator.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain the Observer pattern",
+      "back": "Defines one-to-many relationship where when one object changes state, all dependents are notified automatically. Used in event systems, MVC architectures, reactive programming.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain the Strategy pattern",
+      "back": "Defines family of algorithms, encapsulates each one, makes them interchangeable. Client can select algorithm at runtime. Example: different sorting algorithms or payment methods.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain the Command pattern",
+      "back": "Encapsulates request as an object allowing parameterization of clients with different requests. Enables queuing, logging, undo/redo functionality.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain the Template Method pattern",
+      "back": "Defines algorithm skeleton in base class, lets subclasses override specific steps. Example: DataProcessor with template process() method calling parseData(), validateData(), saveData().",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why do Design Patterns matter beyond code?",
+      "back": "Patterns are communication shortcuts. 'Factory pattern' conveys intent instantly to experienced developers. Reduces misunderstanding, improves onboarding. Names problems, provides proven solutions. Prevents reinventing wheel.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "When should you avoid using Design Patterns?",
+      "back": "Patterns add complexity. YAGNI (You Aren't Gonna Need It): don't use patterns for problems you don't have. Over-use = unnecessary abstraction = harder to understand. Simple code beats clever patterns.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

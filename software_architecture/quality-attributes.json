@@ -1,0 +1,101 @@
+{
+  "name": "Quality Attributes",
+  "cards": [
+    {
+      "front": "What are Quality Attributes?",
+      "back": "Non-functional requirements describing how well system performs its functions. Examples: performance, security, reliability, usability, modifiability, testability.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why are Quality Attributes important?",
+      "back": "Define system success beyond just functionality. Affect user satisfaction, operational costs, security posture, maintenance burden. Must be explicitly considered in design.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Security as a Quality Attribute?",
+      "back": "System resists unauthorized access and malicious attacks. Confidentiality (data privacy), integrity (data accuracy), availability (prevents denial of service). Built through design, not bolted on.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Reliability as a Quality Attribute?",
+      "back": "System performs required function under stated conditions for specified period. Related to bugs, graceful degradation, error handling. Mean Time Between Failures (MTBF) measures reliability.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Usability as a Quality Attribute?",
+      "back": "Ease with which users can accomplish intended tasks. Includes learnability, efficiency, error recovery, aesthetic. Achieved through user research, design, testing.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Testability as a Quality Attribute?",
+      "back": "Ease with which system can be tested to verify correct functionality. Enabled by: loose coupling, high cohesion, dependency injection, clear interfaces. Improves quality and development speed.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Scalability as a Quality Attribute?",
+      "back": "System can handle increased load by adding resources. Vertical (more powerful hardware) or horizontal (more servers). Performance shouldn't degrade with scale.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Interoperability as a Quality Attribute?",
+      "back": "System can work with other systems to exchange and use information. Achieved through standards, APIs, data formats. Requires planning for integration points.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Maintainability as a Quality Attribute?",
+      "back": "Ease of identifying and fixing defects or making modifications. Related to code quality, documentation, architecture. Reduces long-term cost of ownership.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Portability as a Quality Attribute?",
+      "back": "System can run on different platforms/environments with minimal changes. Reduces lock-in to specific technology. Achieved through abstraction and platform-independent design.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How do you prioritize conflicting Quality Attributes?",
+      "back": "Understand business requirements and constraints. Security might override performance. Usability might override performance for user-facing features. Document tradeoffs explicitly.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are Quality Attribute Scenarios?",
+      "back": "Specific, measurable descriptions of required quality. Format: stimulus, environment, response. Example: '5000 concurrent users, normal load, system responds within 2 seconds'. Enables objective evaluation.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How do Tactics relate to Quality Attributes?",
+      "back": "Tactics are architectural decisions supporting quality attributes. Example: caching tactic supports performance. Modifiability tactic: abstraction. Understanding tactics helps design for attributes.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Quality Attribute Trade-off?",
+      "back": "Improving one attribute often worsens another. Security adds latency. Caching reduces consistency. Document tradeoffs, understand costs, make conscious decisions aligned with business goals.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why must Quality Attributes be explicit from the start?",
+      "back": "Adding attributes later is exponentially expensive. Security bolted on = weak. Modifiability retrofitted = rearchitecture. Requirements hide until design phase. Specification forces conversation between architects, business, teams.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How do Quality Attributes affect project scope?",
+      "back": "Security requirement = authentication/encryption infrastructure. Availability requirement = redundancy/monitoring systems. Each attribute multiplies scope and cost. Clients often underestimate true cost of non-functional requirements.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

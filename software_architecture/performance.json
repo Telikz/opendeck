@@ -1,0 +1,107 @@
+{
+  "name": "Performance",
+  "cards": [
+    {
+      "front": "What is Performance in software architecture?",
+      "back": "Degree to which system responds to stimuli within required time and throughput constraints. Measured by response time, throughput, resource utilization.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are key Performance metrics?",
+      "back": "Response time (latency), throughput (requests/sec), resource utilization (CPU, memory), scalability, bottlenecks. Measure under normal and peak loads.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are tactics to improve Performance?",
+      "back": "Caching, asynchronous processing, load balancing, database optimization, resource pooling, lazy loading, parallelization, algorithmic optimization, compression.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How does Caching improve Performance?",
+      "back": "Stores frequently accessed data in fast memory. Reduces repeated computation and database queries. Types: client-side, server-side, database, CDN. Tradeoff: consistency complexity.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How does Asynchronous Processing improve Performance?",
+      "back": "Non-blocking operations allow system to handle multiple requests simultaneously. Client doesn't wait for long-running tasks. Uses queues and workers. Improves throughput.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Concurrency and its impact on Performance?",
+      "back": "Running multiple operations simultaneously. Improves throughput and responsiveness. Challenges: thread safety, race conditions, deadlocks. Requires careful synchronization.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Load Balancing and its role in Performance?",
+      "back": "Distributes incoming requests across multiple servers. Prevents single server bottleneck. Algorithms: round-robin, least connections, weighted, IP hash. Improves scalability.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How does Database Optimization improve Performance?",
+      "back": "Indexing (speed up queries), query optimization, connection pooling, denormalization (reduce joins), partitioning (distribute load), read replicas (distribute reads).",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is N+1 Query Problem?",
+      "back": "Fetching parent, then N queries for each child instead of one join query. Causes excessive database traffic. Solution: use JOIN, batch loading, or eager loading.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How does Resource Pooling improve Performance?",
+      "back": "Reuses expensive resources (database connections, thread pools) instead of creating/destroying repeatedly. Reduces overhead. Example: connection pooling with 10 pre-allocated connections.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Lazy Loading and when to use it?",
+      "back": "Defer loading data until needed instead of upfront. Improves startup time and memory usage. Tradeoff: unexpected latency when accessing data. Use for rarely-accessed data.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How does Compression improve Performance?",
+      "back": "Reduces data size transmitted over network. Example: gzip reduces HTML/JSON response. Tradeoff: CPU cost of compression/decompression. Worthwhile for network-bound systems.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the difference between Latency and Throughput?",
+      "back": "Latency: time to complete single request. Throughput: number of requests completed per unit time. Both matter: low latency important for user experience, high throughput for scalability.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Performance testing and why is it important?",
+      "back": "Tests system behavior under load to identify bottlenecks and capacity limits. Types: load testing (normal load), stress testing (breaking point), spike testing (sudden load). Prevents surprises in production.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Profiling and its role in Performance optimization?",
+      "back": "Analyzing code execution to identify hot spots consuming most resources. Reveals where optimization efforts should focus. Tools: flame graphs, CPU profilers, memory profilers.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why is Performance a business priority?",
+      "back": "Every 100ms latency increase = 1% conversion loss (e.g., Amazon). Slow systems frustrate users, increase churn. Scalability issues limit growth. Performance bottlenecks become crises under high load. Early optimization prevents expensive rewrites later.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "When should you NOT optimize for Performance?",
+      "back": "Premature optimization wastes resources. Focus on architecture-level decisions first (caching, load balancing). Only optimize after profiling identifies real bottlenecks. Readability and simplicity often matter more than micro-optimizations.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

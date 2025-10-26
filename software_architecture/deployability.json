@@ -1,0 +1,107 @@
+{
+  "name": "Deployability",
+  "cards": [
+    {
+      "front": "What is Deployability in software architecture?",
+      "back": "Degree to which system can be effectively deployed to target environment and updated. Includes ease of installation, configuration, updates, and rollback.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why is Deployability important?",
+      "back": "Affects time to market, ability to respond to issues, cost of operations. Poor deployability increases risk of deployment failures and downtime.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are tactics to improve Deployability?",
+      "back": "Containerization, automation, configuration management, monitoring, infrastructure as code, blue-green deployments, canary releases, feature flags, immutable infrastructure.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Containerization and its role in Deployability?",
+      "back": "Package application with dependencies in container. Ensures consistency across environments. Easy to deploy, scale, and roll back. Docker most common. Simplifies environment setup.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Infrastructure as Code (IaC)?",
+      "back": "Define infrastructure using code instead of manual configuration. Version controlled, reproducible, automated provisioning. Tools: Terraform, CloudFormation, Ansible. Enables reliable deployments.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is CI/CD pipeline?",
+      "back": "Continuous Integration: automatically test code changes. Continuous Deployment: automatically deploy to production. Enables frequent, safe releases. Reduces manual work and human error.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Blue-Green Deployment?",
+      "back": "Two identical production environments (blue, green). Deploy to inactive environment, test, then switch traffic. Enables instant rollback if issues. Zero downtime deployments.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Canary Deployment?",
+      "back": "Deploy to small subset of servers/users first. Monitor for issues, gradually roll out to rest. Catches problems early with limited blast radius. Reduces deployment risk.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are Feature Flags and their deployment benefit?",
+      "back": "Toggle features on/off without redeployment. Deploy often, release gradually. Easy experimentation and rollback. Example: deploy new feature disabled, enable for 10% users.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Immutable Infrastructure?",
+      "back": "Infrastructure components are replaced, never modified. Version every change, rebuild from scratch for updates. Eliminates configuration drift. Simplifies deployment and rollback.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Health Checking in Deployment?",
+      "back": "Automated verification system is operational after deployment. Readiness checks (ready to serve traffic), liveness checks (running correctly). Enables automated rollback on failure.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Database Migration in Deployability?",
+      "back": "Applying schema/data changes as part of deployment. Challenges: zero downtime, backward compatibility. Tactics: expand-contract pattern, versioned migrations, feature flags for schema changes.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Orchestration in Deployment?",
+      "back": "Automation of deployment, scaling, networking across multiple machines. Tools: Kubernetes, Docker Swarm. Automates container deployment, updates, and management.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Configuration Management for Deployability?",
+      "back": "Managing environment-specific settings without code changes. Externalize to files/environment variables. Example: database URL for dev/staging/production. Enables same build across environments.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What makes a system easily rollbackable?",
+      "back": "Stateless design, database migrations support undo, feature flags, versioned deployments, health checks to detect failures. Zero-downtime rollback requires careful architecture.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why is Deployability crucial for DevOps?",
+      "back": "Deployment is not one-time event, it's continuous. Poor deployability = infrequent, stressful releases. Good deployability = daily deployments, rapid issue fixes, low risk. Enables culture of continuous improvement and fast feedback loops.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the cost of deployment failures?",
+      "back": "Production incidents cause downtime (lost revenue), customer frustration, reputation damage. Difficult rollbacks extend incidents. Long release cycles delay fixes. Investing in deployability reduces incident frequency and duration. Insurance against catastrophe.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

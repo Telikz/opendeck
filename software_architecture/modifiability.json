@@ -1,0 +1,101 @@
+{
+  "name": "Modifiability",
+  "cards": [
+    {
+      "front": "What is Modifiability in software architecture?",
+      "back": "Degree to which system can be modified to address changing requirements without compromising existing functionality. Affects cost of maintenance and evolution.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why is Modifiability important?",
+      "back": "Requirements change frequently. Modifiable systems reduce maintenance cost, enable faster feature delivery, reduce risk of introducing bugs, improve developer productivity.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are tactics to improve Modifiability?",
+      "back": "Separation of concerns, abstraction, layering, loose coupling, high cohesion, single responsibility, dependency injection, interfaces, configuration externalization.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How does Separation of Concerns improve Modifiability?",
+      "back": "Divides system into distinct parts addressing separate concerns. Each part can be modified independently without affecting others. Reduces cognitive load and change scope.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Abstraction and its role in Modifiability?",
+      "back": "Hide implementation details behind stable interfaces. Allows changing implementation without affecting clients. Example: Database interface lets you swap SQL for NoSQL.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How does Layering improve Modifiability?",
+      "back": "Organizes system into layers, each handling specific aspects. Changes in one layer don't ripple to others. Example: UI, Business Logic, Data Access. Enables independent evolution.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Coupling and how does it affect Modifiability?",
+      "back": "Degree of dependency between components. High coupling increases change propagation. Modifications in one component require changes in many others. Low coupling improves modifiability.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Cohesion and how does it affect Modifiability?",
+      "back": "Degree to which elements in component relate to each other. High cohesion means elements serve single purpose. Easier to understand and modify. Low cohesion complicates changes.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How does Dependency Injection improve Modifiability?",
+      "back": "Inject dependencies instead of creating them. Decouples from concrete implementations. Easy to swap implementations, mock for testing, or add new ones.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How does Externalization improve Modifiability?",
+      "back": "Move configuration to external files instead of hardcoding. Allows runtime behavior changes without recompiling. Example: database URLs, feature flags, timeouts.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Polymorphism and its role in Modifiability?",
+      "back": "Allows objects to take multiple forms through inheritance or interfaces. New types can be added without modifying existing code. Example: Payment processors with common interface.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How do Design Patterns improve Modifiability?",
+      "back": "Provide proven solutions to common design problems. Use patterns like Strategy, Decorator, Factory to make systems more flexible and adaptable to change.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the cost of Modifiability?",
+      "back": "Over-engineering for future changes that never happen. Can increase initial development time. Balance needed: implement modifiability for expected changes, not all possible changes.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How do you measure Modifiability?",
+      "back": "Time to implement common changes, number of components affected by change, cyclomatic complexity, code metrics (coupling, cohesion), number of defects introduced by changes.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why does Modifiability matter for business?",
+      "back": "Markets change rapidly, competition demands fast feature delivery. Modifiable systems let teams respond to opportunities quickly. Unmaintainable code becomes liability: each change takes longer, costs more, breaks more things. Agility directly impacts revenue.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the relationship between Modifiability and Testing?",
+      "back": "Modifiable systems are testable. Tight coupling makes testing hard (need to mock many dependencies). Loose coupling enables isolated testing. Better testing confidence means developers change code fearlessly. Bad modifiability = fear of change = technical debt accumulation.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

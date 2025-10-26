@@ -1,0 +1,89 @@
+{
+  "name": "SOLID Principles",
+  "cards": [
+    {
+      "front": "What does SOLID stand for?",
+      "back": "Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain Single Responsibility Principle (SRP)",
+      "back": "A class should have only one reason to change. Each class should be responsible for a single piece of functionality. This makes code more maintainable and testable.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is an example of violating SRP?",
+      "back": "A User class that handles user data, email validation, password hashing, and database persistence. Better: split into User, EmailValidator, PasswordHasher, and UserRepository classes.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain Open/Closed Principle (OCP)",
+      "back": "Software entities should be open for extension but closed for modification. Use inheritance, composition, and interfaces to extend behavior without changing existing code.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How do you implement OCP in practice?",
+      "back": "Use abstract classes and interfaces. Example: PaymentProcessor interface with CreditCardProcessor, PayPalProcessor implementations. Add new payment types without modifying existing code.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain Liskov Substitution Principle (LSP)",
+      "back": "Derived classes must be substitutable for their base classes without breaking functionality. If S is a subtype of T, objects of type S should behave like objects of type T.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What violates LSP?",
+      "back": "A Square class inheriting from Rectangle but breaking width/height independence. If Rectangle.setWidth() and Rectangle.setHeight() are called, Square should update both equally. Rectangle client code would break with Square.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain Interface Segregation Principle (ISP)",
+      "back": "Clients should not be forced to depend on interfaces they don't use. Create small, focused interfaces instead of large, monolithic ones.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Example of violating ISP",
+      "back": "A Worker interface with work() and eat() methods. A Robot class must implement eat() even though robots don't eat. Better: separate into Worker and Eater interfaces.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Explain Dependency Inversion Principle (DIP)",
+      "back": "High-level modules should not depend on low-level modules. Both should depend on abstractions. Depend on interfaces/abstractions, not concrete implementations.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "How does DIP relate to dependency injection?",
+      "back": "Dependency injection is a technique to implement DIP. Instead of a class creating its dependencies, they're injected (passed in). Allows swapping implementations and easier testing with mocks.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Example of DIP violation",
+      "back": "A PaymentService directly instantiates PayPalProcessor. If you need to switch to Stripe, you must modify PaymentService. Better: inject a PaymentProcessor interface.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why do SOLID principles reduce bugs?",
+      "back": "SRP: each component has one reason to change = fewer bugs per change. OCP: extend without modifying = no regression risk. LSP: correct subtyping = no type confusion. Together: changes are surgical, not systemic.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the cost of violating SOLID?",
+      "back": "Violation forces you to change multiple places for single feature. Bugs cascade. Hard to test. Each change risks regressions. Maintenance slows over time (technical debt multiplier). SOLID upfront saves dramatically later.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

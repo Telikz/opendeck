@@ -1,0 +1,107 @@
+{
+  "name": "Integrability",
+  "cards": [
+    {
+      "front": "What is Integrability in software architecture?",
+      "back": "Degree to which system can work with other external systems to exchange information and coordinate actions. Critical in modern ecosystems of interconnected services.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why is Integrability important?",
+      "back": "Most systems don't exist in isolation. Must integrate with third-party services, legacy systems, partners. Poor integrability increases development cost and time to market.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are tactics to improve Integrability?",
+      "back": "Well-defined APIs, standard protocols (REST, gRPC), data format standards (JSON, XML), documentation, versioning, API contracts, adapter patterns, message queues, webhooks.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What makes a good API for Integrability?",
+      "back": "Clear documentation, consistent design, versioning strategy, backward compatibility, error handling, rate limiting, authentication. Should be easy for external developers to understand and use.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is API Versioning and why is it important?",
+      "back": "Managing API changes without breaking existing clients. Strategies: URL versioning (/v1/, /v2/), header versioning, parameter versioning. Enables adding features while supporting old versions.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Backward Compatibility in APIs?",
+      "back": "Newer versions work with clients expecting older versions. Add new fields optionally, don't remove old ones. Clients can upgrade incrementally. Critical for public APIs.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are common Integration patterns?",
+      "back": "Request-Response (synchronous), Event-driven (asynchronous), Batch processing, Webhooks, message queues. Choose based on latency requirements and coupling tolerance.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the Adapter pattern for Integration?",
+      "back": "Wraps external system interface to match internal expectations. Hides complexity of external system. Enables loose coupling from external service implementation.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are API Contract Testing?",
+      "back": "Tests that verify contract between consumer and provider. Ensures compatibility before production. Both sides test against contract. Catches breaking changes early.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Webhook in Integrability?",
+      "back": "Callback mechanism where external system notifies your system of events. Decouples systems, enables real-time updates. Challenges: ensuring delivery, security, retry logic.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Message Queue in Integration?",
+      "back": "Decouples systems through asynchronous message passing. Producer sends message, consumer processes later. Enables resilience, scalability. Examples: RabbitMQ, Kafka, SQS.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the difference between RPC and REST for Integration?",
+      "back": "RPC: call remote functions directly, tight coupling, synchronous. REST: resource-oriented, stateless, uses HTTP semantics. REST more scalable, loose coupling. REST preferred for most integrations.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is gRPC and its advantages for Integration?",
+      "back": "Modern RPC framework using Protocol Buffers. Advantages: fast (binary), type-safe, supports streaming, multiple languages. Better performance than REST. Good for service-to-service communication.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is API Documentation importance for Integrability?",
+      "back": "Clear documentation is essential for external developers. Include: endpoints, parameters, responses, errors, rate limits, examples, authentication. Tools: Swagger/OpenAPI, API portals.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Rate Limiting and why important for public APIs?",
+      "back": "Restrict requests per client to prevent abuse and ensure fair usage. Protects infrastructure from overload. Communicate limits clearly. Clients can handle 429 responses with backoff.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why is Integrability critical for ecosystems?",
+      "back": "Modern apps are platforms: internal services, third-party integrations, partner ecosystems. Poor APIs = limited ecosystem = reduced value. Good integrability multiplies reach: Stripe's API ecosystem > direct product. Drives adoption and network effects.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the cost of API breaking changes?",
+      "back": "Breaking changes force all consumers to update simultaneously. Causes outages across ecosystem. Destroys trust. Must support multiple versions indefinitely. Versioning from start is cheaper than retrofitting later.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}

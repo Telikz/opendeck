@@ -1,0 +1,101 @@
+{
+  "name": "System Design Fundamentals",
+  "cards": [
+    {
+      "front": "What are key system design principles?",
+      "back": "Scalability, availability, fault tolerance, consistency, maintainability, performance. Balance tradeoffs based on requirements.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Scalability?",
+      "back": "Ability to handle increased load. Vertical: add resources to single machine. Horizontal: add more machines. Horizontal scales better long-term but introduces complexity.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is the CAP theorem?",
+      "back": "Distributed systems can guarantee at most 2 of 3: Consistency (all nodes see same data), Availability (system responds to requests), Partition tolerance (survives network splits).",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is eventual consistency?",
+      "back": "After updates, all copies of data will eventually be consistent. Trades strong consistency for availability and partition tolerance. Used in distributed systems.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Load Balancing?",
+      "back": "Distributes incoming requests across multiple servers. Improves scalability and availability. Algorithms: round-robin, least connections, IP hash, random.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Caching and why is it important?",
+      "back": "Stores frequently accessed data in fast-access storage. Reduces database load, decreases latency. Types: client-side, CDN, application-level, database query cache.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are Cache invalidation strategies?",
+      "back": "TTL (time-to-live), write-through (update both cache and DB), write-behind (update cache first, DB later), invalidation on update. Choose based on consistency requirements.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Database Replication?",
+      "back": "Copying data across multiple database instances. Master-Slave: master handles writes, slaves handle reads. Master-Master: both can write but causes conflicts. Improves availability and read scalability.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Database Partitioning/Sharding?",
+      "back": "Splitting data across multiple database servers. Horizontal scaling for writes. Shard key determines distribution. Challenges: uneven data distribution, cross-shard queries, joins become expensive.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Asynchronous Processing?",
+      "back": "Offload long-running tasks to background workers using message queues. Improves responsiveness. Client doesn't wait for completion. Challenges: guaranteeing processing, handling failures.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is ACID vs BASE?",
+      "back": "ACID (relational DBs): Atomicity, Consistency, Isolation, Durability - strong guarantees. BASE (NoSQL): Basically Available, Soft state, Eventual consistency - more scalable, weaker consistency.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What are tradeoffs between SQL and NoSQL?",
+      "back": "SQL: ACID, strong consistency, schema-based, scales vertically. NoSQL: flexible schema, horizontal scaling, eventual consistency, high availability. Choose based on consistency and scale requirements.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Rate Limiting?",
+      "back": "Restricts number of requests per user/IP. Protects from abuse and ensures fair resource usage. Algorithms: token bucket, sliding window, fixed window.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is Monitoring and Logging importance?",
+      "back": "Essential for understanding system health, detecting issues, debugging problems. Collect metrics (latency, throughput), logs, traces. Use dashboards and alerts.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "Why do system design tradeoffs matter?",
+      "back": "Perfect system is impossible. CAP theorem, consistency vs availability, security vs performance. Every choice enables some scenarios, prevents others. Good architects make conscious tradeoffs aligned with business requirements, not random choices.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    },
+    {
+      "front": "What is technical debt in system design?",
+      "back": "Quick fixes without proper architecture accumulate costs. Shortcuts that work today become bottlenecks tomorrow. Example: no caching strategy until performance crisis. Better to invest in architecture upfront than pay exponentially more later.",
+      "score": 0,
+      "last_review": "0001-01-01T00:00:00Z"
+    }
+  ]
+}
